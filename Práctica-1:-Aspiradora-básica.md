@@ -28,6 +28,10 @@ Finalmente, se encuentra el estado TURN, cuya función es realizar un giro aleat
 
 Se optó por esta última opción, ya que había sido utilizada previamente en los estados anteriores y permitía mantener coherencia en la forma de gestionar los cambios de movimiento.
 
+
+https://github.com/user-attachments/assets/492f5ad3-b4dd-4230-b6e7-463496e09694
+
+
 ## Conclusiones
 Dado que el robot aspiradora con el que trabajamos es de gama baja, contamos con pocos sensores para poder manejar su ruta de forma correcta, por eso, su algoritmo solo puede ser una máquina de estados sencilla. El estado SPIRAL es el que nos permite cubrir el máximo área de la casa, mientras que FORWARD y BACKWARDS nos permiten llegar a limpiar las esquinas y espacios más pequeños. Sin embargo, esto no es nada eficiente ya que ejecutará este algoritmo de forma infinita hasta limpiar la casa y como no está controlado por mapeo o por cámara, puede concluir en una sobrecarga de la batería o de otros componentes, dándole una menor esperanza de vida al robot.
 
