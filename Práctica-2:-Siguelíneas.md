@@ -34,4 +34,9 @@ Gracias a la combinación de la mirada anticipada, el filtrado de error y el con
 
 https://github.com/user-attachments/assets/21dce947-a1e8-408b-86fb-d43e81c4532e
 
+Otros circuitos
+
+https://github.com/user-attachments/assets/6371b848-103d-44a9-b32f-e2b604844669
+
+
 La mayor dificultad no residió en la arquitectura del código, sino en el ajuste de prueba y error de las constantes frente a las caídas de fotogramas del entorno de simulación.
