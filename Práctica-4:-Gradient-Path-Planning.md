@@ -2,9 +2,7 @@
 El objetivo de esta práctica es implementar un algoritmo de navegación con la lógica de Gradient Path Planning, para que un coche pueda navegar a cualquier punto que el usuario le indique a partir de un mapa ya dado.
 
 ## Algoritmo implementado
-La planificación de descenso por gradiente genera un campo de potencial partiendo desde la posición del destino, asignando inicialmente el valor 0 a esa celda. Los vecinos directos (arriba, abajo, izquierda, derecha) reciben el valor 1, y cada nuevo paso de propagación va sumando 
-
-1. De este modo, el campo se propaga como una onda que avanza por los espacios libres del mapa, sin atravesar los obstáculos, hasta llegar al punto de partida.
+La planificación de descenso por gradiente genera un campo de potencial partiendo desde la posición del destino, asignando inicialmente el valor 0 a esa celda. Los vecinos directos (arriba, abajo, izquierda, derecha) reciben el valor 1, y cada nuevo paso de propagación va sumando 1. De este modo, el campo se propaga como una onda que avanza por los espacios libres del mapa, sin atravesar los obstáculos, hasta llegar al punto de partida.
 
 Cuando la onda alcanza un obstáculo, la propagación se detiene en esa dirección. Los obstáculos elevan el valor del campo en sus alrededores, incrementando artificialmente el potencial de las celdas vecinas para reducir la probabilidad de que el robot elija una trayectoria demasiado próxima a ellos. Así se consigue mantener distancia de seguridad sin engrosar físicamente los obstáculos.
 
