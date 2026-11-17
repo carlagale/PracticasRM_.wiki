@@ -71,6 +71,11 @@ Esta es una representaación de la navegación del coche a cámara rápida:
 
 https://github.com/user-attachments/assets/3fefadb3-1e7e-40ee-87c9-50030633a856
 
+Es reactivo, de manera que, si se selecciona otro destino antes de que el coche llegue al destino inicial, reacalcula la ruta para poder llegar al nuevo destino.
+
+
+https://github.com/user-attachments/assets/a729b4d1-48b8-4858-8f46-f9df2f14678c
+
 
 ## Conclusiones y reflexiones
 
